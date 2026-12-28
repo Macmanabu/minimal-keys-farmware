@@ -1,5 +1,6 @@
 #include "minimal-keys.dtsi"
 #include <dt-bindings/input/input-event-codes.h>
+#include <input/processors.dtsi>
 #include <input/processors/runtime-input-processor.dtsi>
 &xiao_serial { status = "disabled"; };
 
@@ -57,7 +58,7 @@
     trackball_listener {
         compatible = "zmk,input-listener";
         device = <&trackball>;
-        input-processors = <&mouse_runtime_input_processor>;
+        input-processors = <&mouse_runtime_input_processor &zip_scroll_scaler 2 5>;
     };
 };
 
