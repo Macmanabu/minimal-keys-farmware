@@ -10,20 +10,21 @@ manifest:
       url-base: https://github.com/cormoran
   projects:
     - name: zmk
-      remote: hyhy-masa
-      # Pinned to the Phase 4 cursor-lag fix (mouse delta accumulator, commit B)
-      # built on the diag instruments. Repin to a SHA after Phase 4 validates.
-      revision: aa6ddd443e4618d80518aeeb65022658b1725991
+      remote: cormoran
+      revision: main+custom-studio-protocol
       import: app/west.yml
     - name: zmk-driver-pmw3610-with-custom-studio-rpc
+      remote: cormoran
+      revision: main
+    - name: zmk-feature-custom-settings
       remote: cormoran
       revision: main
     - name: zmk-rgbled-widget
       remote: caksoylar
       revision: e9472d6c
     - name: zmk-module-runtime-input-processor
-      remote: hyhy-masa
-      revision: 8103d061
+      remote: cormoran
+      revision: main
     - name: zmk-module-ble-management
       remote: hyhy-masa
       revision: 851661cd
