@@ -28,6 +28,9 @@ manifest:
     - name: zmk-behavior-runtime-sensor-rotate
       remote: hyhy-masa
       revision: efed4f23
+    - name: zmk-module-battery-history
+      remote: cormoran
+      revision: main
     - name: zmk-module-hold-tap-rpc
       remote: hyhy-masa
       revision: 2a352a2
