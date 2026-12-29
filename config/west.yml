@@ -6,6 +6,8 @@ manifest:
       url-base: https://github.com/hyhy-masa
     - name: caksoylar
       url-base: https://github.com/caksoylar
+    - name: cormoran
+      url-base: https://github.com/cormoran
   projects:
     - name: zmk
       remote: hyhy-masa
@@ -13,11 +15,9 @@ manifest:
       # built on the diag instruments. Repin to a SHA after Phase 4 validates.
       revision: aa6ddd443e4618d80518aeeb65022658b1725991
       import: app/west.yml
-    - name: pmw3610-driver-minimal
-      remote: hyhy-masa
-      # Pinned to the mk2-ble-diag-phase0 tip at the 2026-07-08 farmware release.
-      revision: 67db342ef94faab994158eecfd99b0fc56b99a52
-      path: modules/pmw3610-driver-minimal
+    - name: zmk-driver-pmw3610-with-custom-studio-rpc
+      remote: cormoran
+      revision: main
     - name: zmk-rgbled-widget
       remote: caksoylar
       revision: e9472d6c
