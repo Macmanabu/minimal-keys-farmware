@@ -52,5 +52,17 @@ manifest:
 
       revision: main
 
+    - name: zmk-feature-default-layer
+
+      remote: cormoran
+
+      revision: codex/custom-rpc-rewrite
+
+    - name: zmk-feature-os-detection
+
+      remote: cormoran
+
+      revision: main
+
   self:
     path: config
