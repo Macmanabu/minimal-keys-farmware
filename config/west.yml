@@ -40,5 +40,17 @@ manifest:
     - name: zmk-module-runtime-combos
       remote: hyhy-masa
       revision: 119de78
+    - name: zmk-module-ble-management
+
+      remote: cormoran
+
+      revision: main
+
+    - name: zmk-module-settings-rpc
+
+      remote: cormoran
+
+      revision: main
+
   self:
     path: config
