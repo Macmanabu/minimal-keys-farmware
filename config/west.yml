@@ -31,6 +31,9 @@ manifest:
     - name: zmk-module-battery-history
       remote: cormoran
       revision: main
+    - name: zmk-feature-device-info
+      remote: cormoran
+      revision: main
     - name: zmk-module-hold-tap-rpc
       remote: hyhy-masa
       revision: 2a352a2
