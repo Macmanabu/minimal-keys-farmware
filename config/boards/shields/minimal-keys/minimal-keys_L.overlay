@@ -1,4 +1,5 @@
 #include "minimal-keys.dtsi"
+#include <behaviors/battery_history_request.dtsi>
 
 &xiao_serial { status = "disabled"; };
 
