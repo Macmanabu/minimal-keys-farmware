@@ -56,7 +56,7 @@ manifest:
 
       remote: cormoran
 
-      revision: main
+      revision: codex/custom-rpc-rewrite
 
       import: true
 
