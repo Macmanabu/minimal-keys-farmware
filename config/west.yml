@@ -56,7 +56,9 @@ manifest:
 
       remote: cormoran
 
-      revision: codex/custom-rpc-rewrite
+      revision: main
+
+      import: true
 
     - name: zmk-feature-os-detection
 
