@@ -66,5 +66,11 @@ manifest:
 
       revision: main
 
+    - name: zmk-feature-fast-keymap
+
+      remote: cormoran
+
+      revision: main
+
   self:
     path: config
